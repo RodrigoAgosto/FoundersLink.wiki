@@ -15,3 +15,15 @@ Supporting multimedia and text-based business content
 Enabling discovery by niche, location, or industry
 
 Whether you’re looking to find collaborators, promote a launch, or just connect with people who understand the grind, FoundersLink is where real founders connect.
+---
+
+### ✅ What to Do Now:
+1. Open `README.md` in VS Code
+2. Paste the above content
+3. Save the file
+4. In your terminal:
+
+```bash
+git add README.md
+git commit -m "Update project README with full description and setup"
+git push
